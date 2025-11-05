@@ -67,11 +67,11 @@ body {
 }
 
 .logo-icon {
-    width: 40px;
-    height: 40px;
+    width: 50px;
+    height: 50px;
     border-radius: 8px;
     overflow: hidden;
-    background: var(--primary);
+    background: none;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1128,6 +1128,7 @@ textarea {
     background: #f1f2f6;
     color: #7f8c8d;
     transition: all 0.3s ease;
+    text-decoration: none;
 }
 
 .social-links a:hover {
@@ -1538,27 +1539,43 @@ footer {
     line-height: 1.7;
 }
 
-.social-icons {
+.contact-info {
     display: flex;
-    gap: 15px;
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+    padding: 1rem 1.5rem;
+    border-radius: var(--border-radius, 8px);
+    transition: var(--transition, all 0.3s ease);
 }
 
-.social-icons a {
+.contact-info a {
     display: flex;
     align-items: center;
+    gap: 8px;
+    background: var(--gradient-primary, linear-gradient(135deg, #0A1E4A, #0077B6));
+    color: #fff;
+    padding: 0.6rem 1rem;
+    border-radius: var(--radius-md, 10px);
+    font-weight: 500;
+    font-size: 15px;
+    text-decoration: none;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    width: 100%;
+    max-width: 320px;
     justify-content: center;
-    width: 40px;
-    height: 40px;
-    border-radius: 50%;
-    background: rgba(255, 255, 255, 0.1);
-    color: white;
-    transition: all 0.3s ease;
 }
 
-.social-icons a:hover {
-    background: var(--accent);
-    transform: translateY(-3px);
+.contact-info a:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md, 0 4px 14px rgba(0, 0, 0, 0.1));
 }
+
+.contact-info i {
+    color: #25D366; /* WhatsApp green */
+    font-size: 18px;
+}
+
 
 .footer-links ul {
     list-style: none;
@@ -1594,7 +1611,7 @@ footer {
 
 /* Payment Section */
 .payment-section {
-    background: rgba(255, 255, 255, 0.08);
+    background:none;
     border-radius: 12px;
     padding: 25px;
     backdrop-filter: blur(10px);
